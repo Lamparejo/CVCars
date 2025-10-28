@@ -1,0 +1,13 @@
+opencv-python
+torch
+torchvision
+ultralytics
+deep-sort-realtime
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+Pillow
+scipy>

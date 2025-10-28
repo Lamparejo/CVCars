@@ -1,0 +1,45 @@
+# Project-specific files
+data/temp/
+data/output/
+logs/
+*.pt
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+
+# mypy
+.mypy_cache/
+
+data/input/*.mp4
+data/input/*.avi
+data/input/*.mov
+data/input/*.mkv
+data/output/*.mp4
+data/output/*.avi
+logs/*.log
+*.weights
+*.pt
+*.onnx
+
+# IDE specific
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
+
+# Model files (too large for git)
+yolov8*.pt
+
